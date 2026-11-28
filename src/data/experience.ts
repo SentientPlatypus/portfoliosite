@@ -25,6 +25,17 @@ export const experienceCategories: { id: ExperienceCategory; label: string; bran
 
 export const experiences: Experience[] = [
   {
+    id: 'anduril-software-engineer-coop',
+    title: 'Software Engineer (Co-op)',
+    company: 'Anduril Industries',
+    period: 'Sep 2027 – Jan 2028',
+    location: 'Waltham, Massachusetts (on-site)',
+    category: 'professional',
+    logo: '/logos/anduril.png',
+    description:
+      'Incoming fall 2027 co-op on the Mission Critical Imaging & Perception team.',
+  },
+  {
     id: 'millennium-applied-ai-engineer',
     title: 'Applied AI Engineer',
     company: 'Millennium',
